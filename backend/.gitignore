@@ -1,0 +1,25 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Logs
+error_logs/
+logs/
+*.log
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+!.env.example
