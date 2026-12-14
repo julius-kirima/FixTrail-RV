@@ -1,0 +1,43 @@
+{
+    "admins": [
+        {
+            "user_id": "USR-B48F4ADE",
+            "name": "JULIUS KIRIMA",
+            "email": "julius.kirima@staff.jukatech.com",
+            "permissions": [
+                "edit"
+            ]
+        }
+    ],
+    "students": [
+        {
+            "user_id": "USR-509BCF34",
+            "name": "BRIAN MAINA",
+            "email": "brian.maina@juka.com",
+            "department": "ICT"
+        }
+    ],
+    "technicians": [],
+    "facilities": [
+        {
+            "facility_id": "FAC-59F76936",
+            "name": "MORINGA",
+            "location": "R-0012",
+            "report_ids": [
+                "RPT-2063F7FB"
+            ]
+        }
+    ],
+    "fault_reports": [
+        {
+            "report_id": "RPT-2063F7FB",
+            "facility_id": "FAC-59F76936",
+            "student_id": "USR-509BCF34",
+            "title": "Computor",
+            "description": "Computor not working",
+            "status": "In Progress",
+            "created_date": "2026-12-14T02:19:20"
+        }
+    ],
+    "assignments": []
+}
